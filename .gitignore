@@ -1,0 +1,20 @@
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets (never commit)
+.env
+*.env
+*.pem
+*.key
+
+# Paper PDF (not redistributed: download it from arXiv)
+*.pdf
+
+# Personal files and slides
+presentation/
+*.pptx
+.DS_Store
+.vscode/
